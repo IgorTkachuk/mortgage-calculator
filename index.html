@@ -9,10 +9,7 @@
       href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Barlow&display=swap"
-      rel="stylesheet"
-    />
+    <script src="./index.js"></script>
 
     <link rel="stylesheet" href="style.css" />
     <title>Mortgage repayment calculator</title>
@@ -24,10 +21,10 @@
           <h1>Mortgage Calculator</h1>
           <button class="clear-all" type="reset">Clear All</button>
         </div>
-        <label class="mortgage-ammount">
+        <label class="mortgage-amount">
           Mortgage Amount
           <div class="wrapper wrapper-right">
-            <input type="text" name="Mortgage Amount" id="mortgage-ammount" />
+            <input type="text" name="mortgage-amount" id="mortgage-ammount" />
           </div>
         </label>
         <span class="error-lbl error-ammount">This field is required</span>
@@ -36,12 +33,7 @@
             <label class="mortgage-term">
               Mortgage Term
               <div class="wrapper wrapper-left">
-                <input
-                  type="text"
-                  name="Mortgage Term"
-                  id="mortgage-term"
-                  class="error"
-                />
+                <input type="text" name="mortgage-term" id="mortgage-term" />
               </div>
             </label>
             <span class="error-lbl error-term">This field is required</span>
@@ -50,12 +42,7 @@
             <label class="interest-rate">
               Interest Rate
               <div class="wrapper wrapper-left">
-                <input
-                  type="text"
-                  name="Interest Rate"
-                  id="interest-rate"
-                  class="error"
-                />
+                <input type="text" name="interest-rate" id="interest-rate" />
               </div>
             </label>
             <span class="error-lbl error-interest-rate"
@@ -66,11 +53,21 @@
         <div class="mortgage-type">
           <label>Mortgage Type</label>
           <div class="radio">
-            <input type="radio" name="mortgage-type" id="repayment" />
+            <input
+              type="radio"
+              name="mortgage-type"
+              id="repayment"
+              value="repayment"
+            />
             <label for="repayment">Repayment</label>
           </div>
           <div class="radio">
-            <input type="radio" name="mortgage-type" id="interestonly" />
+            <input
+              type="radio"
+              name="mortgage-type"
+              id="interestonly"
+              value="interestonly"
+            />
             <label for="interestonly">Interest Only</label>
           </div>
         </div>
@@ -80,7 +77,7 @@
           Calculate Repayments
         </button>
       </form>
-      <div class="result pre" style="display: none">
+      <div class="result pre">
         <img src="./assets/images/illustration-empty.svg" alt="calculator" />
         <h2>Results shown here</h2>
         <p>
@@ -88,7 +85,7 @@
           monthly repayments would be.
         </p>
       </div>
-      <div class="result resume">
+      <div class="result resume" style="display: none">
         <h2>Your results</h2>
         <p>
           Your results are shown below based on the information you provided. To
@@ -98,12 +95,12 @@
         <div class="resume-wrapper">
           <div class="monthly-repayment">
             <span>Your monthly repayments</span>
-            <span class="monthly-repayment-value">£1,797.74</span>
+            <span class="monthly-repayment-value"></span>
           </div>
           <hr />
           <div class="total">
             <span>Total you'll repay over the term</span>
-            <span class="total-value">£539,322.94</span>
+            <span class="total-value"></span>
           </div>
         </div>
       </div>
